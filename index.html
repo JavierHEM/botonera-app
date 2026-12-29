@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Botonera: tu celular como panel de botones</title>
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="stylesheet" href="sitio.css">
+</head>
+<body>
+  <header>
+    <h1>Botonera</h1>
+    <p class="lead">Controla tu PC con Windows desde un celular Android, por Bluetooth y sin cables.</p>
+    <img class="screen" src="inicio.png" width="1560" height="720" alt="Página de inicio: hora, clima y botones de YouTube, Spotify y Crunchyroll">
+  </header>
+
+  <section aria-labelledby="descargas">
+    <h2 id="descargas">Descargas</h2>
+    <p>Necesitas las dos: una en el PC y otra en el celular.</p>
+    <div class="downloads">
+      <div class="card">
+        <h3>1. En el PC</h3>
+        <p>Windows 10 u 11 de 64 bits, con Bluetooth.</p>
+        <a class="button" href="https://github.com/JavierHEM/botonera-app/releases/latest/download/botonera-instalador.exe">Descargar para Windows</a>
+      </div>
+      <div class="card">
+        <h3>2. En el celular</h3>
+        <p>Android 8 o superior. No funciona en iPhone.</p>
+        <a class="button" href="https://github.com/JavierHEM/botonera-app/releases/latest/download/botonera-android.apk">Descargar para Android</a>
+      </div>
+      <div class="card qr">
+        <img src="qr.svg" width="148" height="148" alt="Código QR de esta página">
+        <p>¿Estás en el PC? Escanea este código para abrir la página en el celular.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pasos">
+    <h2 id="pasos">Cómo instalarla</h2>
+    <ol class="steps">
+      <li>
+        <h3>Instala el programa en el PC</h3>
+        <p>Abre el archivo descargado. Windows avisará que el editor es desconocido, porque el programa no tiene una firma digital de pago. Si confías en quien te compartió esta página, elige <b>Más información → Ejecutar de todas formas</b>.</p>
+        <p>Al terminar se abre una página para elegir la ciudad del clima.</p>
+      </li>
+      <li>
+        <h3>Empareja el celular con Windows</h3>
+        <p>En el celular, deja abiertos los ajustes de Bluetooth. En el PC, ve a <b>Configuración → Bluetooth y dispositivos → Agregar dispositivo → Bluetooth</b>, elige el celular y acepta en los dos.</p>
+      </li>
+      <li>
+        <h3>Instala la aplicación en el celular</h3>
+        <p>Abre esta página en el celular, descarga la aplicación y permite la instalación cuando lo pregunte.</p>
+        <p class="note"><b>En Samsung</b>, si aparece bloqueada, desactiva <b>Ajustes → Seguridad y privacidad → Bloqueador automático</b>. Vuelve a activarlo apenas termines: Botonera sigue funcionando.</p>
+      </li>
+      <li>
+        <h3>Conéctalos</h3>
+        <p>Con Botonera abierta en el PC, abre la aplicación, acepta el permiso de <b>Dispositivos cercanos</b> y elige tu PC. Escribe el código de 6 dígitos que aparece en la pantalla del PC.</p>
+      </li>
+    </ol>
+    <img class="screen" src="multimedia.png" width="1560" height="720" alt="Página Multimedia: controles de música, volumen, Spotify y YouTube">
+  </section>
+
+  <section aria-labelledby="usar">
+    <h2 id="usar">Para sacarle provecho</h2>
+    <details>
+      <summary>Agregar tus propios sonidos</summary>
+      <p>Copia archivos MP3 o WAV en <b>Música → sonidos-botonera</b>. Aparecen solos en la página Sonidos, con el nombre del archivo.</p>
+      <p>Para que se oigan en una llamada, instala <a href="https://vb-audio.com/Cable/">VB-CABLE</a>, haz que tu micrófono se escuche por <b>CABLE Input</b> y elige <b>CABLE Output</b> como entrada en Discord.</p>
+    </details>
+    <details>
+      <summary>Cambiar la ciudad del clima</summary>
+      <p>En el PC, haz clic derecho en el ícono de Botonera, junto al reloj, y elige <b>Configurar</b>.</p>
+    </details>
+    <details>
+      <summary>Activar la página de Discord</summary>
+      <p>Pide a quien te compartió esta página que te invite como probador, y acepta la invitación de Discord. Después actívala en <b>Configurar</b> y elige <b>Autorizar Discord</b> en el ícono de Botonera.</p>
+    </details>
+  </section>
+
+  <section aria-labelledby="problemas">
+    <h2 id="problemas">Si algo no funciona</h2>
+    <details>
+      <summary>La aplicación no encuentra el PC</summary>
+      <p>Revisa que Botonera esté abierta en el PC y el Bluetooth encendido en los dos. Si sigue igual, quita cada equipo del Bluetooth del otro y emparéjalos de nuevo.</p>
+    </details>
+    <details>
+      <summary>No veo el código de 6 dígitos</summary>
+      <p>Toca <b>Mostrar un código en el PC</b> en el celular. Puede estar detrás de otra ventana. Dura 2 minutos.</p>
+    </details>
+    <details>
+      <summary>Windows no me deja instalarla</summary>
+      <p>Si no aparece <b>Ejecutar de todas formas</b>, el Control inteligente de aplicaciones la está bloqueando. No lo desactives solo por esto: pregúntale primero a quien te compartió la página.</p>
+    </details>
+  </section>
+
+  <footer>
+    <p><b>Privacidad:</b> el celular habla solo con tu PC. El PC consulta el clima a Open-Meteo con la ubicación aproximada de tu ciudad y, si lo activas, usa el Discord instalado. Botonera no tiene cuentas ni publicidad y no recopila datos.</p>
+    <p>Proyecto personal, sin relación con las marcas mencionadas.</p>
+  </footer>
+</body>
+</html>

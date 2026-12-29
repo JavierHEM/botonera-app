@@ -1,0 +1,30 @@
+:root { --bg: #09090b; --card: #18181b; --line: #3f3f46; --muted: #b4b4bd; --blue: #1d4ed8; }
+* { box-sizing: border-box; }
+body { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem 3rem; background: var(--bg); color: #f4f4f5; font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+header { padding-top: 3rem; }
+h1 { margin: 0; font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.1; letter-spacing: -.02em; }
+h2 { margin: 3.5rem 0 .5rem; font-size: 1.6rem; line-height: 1.25; }
+h3 { margin: 0 0 .35rem; font-size: 1.12rem; }
+p { margin: .4rem 0 .8rem; color: var(--muted); }
+b { color: #f4f4f5; }
+a { color: #93c5fd; }
+.lead { max-width: 34rem; font-size: 1.2rem; }
+.screen { display: block; width: 100%; height: auto; margin-top: 1.5rem; border: 1px solid var(--line); border-radius: 20px; }
+.downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.card { display: flex; flex-direction: column; padding: 1.25rem; border-radius: 16px; background: var(--card); }
+.card p { flex: 1; }
+.button { display: block; padding: .85rem 1rem; border-radius: 12px; background: var(--blue); color: #fff; font-weight: 650; text-align: center; text-decoration: none; }
+.button:hover { background: #2563eb; }
+.qr { align-items: center; text-align: center; }
+.qr img { border-radius: 10px; }
+.qr p { margin-bottom: 0; }
+.steps { margin: 1rem 0 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { position: relative; padding: 0 0 1.25rem 3.25rem; counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: -.15rem; width: 2.1rem; height: 2.1rem; border-radius: 10px; background: #27272a; font-weight: 700; line-height: 2.1rem; text-align: center; }
+.note { padding: .8rem 1rem; border-radius: 12px; background: #2a2110; color: #fde9b8; }
+.note b { color: #fff7e0; }
+details { border-bottom: 1px solid #27272a; }
+summary { padding: .9rem 0; font-weight: 600; cursor: pointer; }
+footer { margin-top: 3.5rem; font-size: .92rem; }
+:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; border-radius: 6px; }
+@media (max-width: 40rem) { header { padding-top: 2rem; } .qr { display: none; } .screen { border-radius: 12px; } }
